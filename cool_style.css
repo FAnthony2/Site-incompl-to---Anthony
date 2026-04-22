@@ -9,12 +9,33 @@ body {
 
 .quem-sou-body {
     font-family: Arial, Helvetica, sans-serif;
-    background: linear-gradient(to bottom, rgb(69, 15, 48), rgb(2, 94, 98));
+    background: linear-gradient(to bottom, rgb(77, 0, 17), rgb(0, 0, 0));
     color: floralwhite;
     margin: 0px; 
     overflow-y: scroll;
     overflow-x: hidden;
 }
+
+.amiguchos-body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to bottom, rgb(56, 1, 29), rgb(170, 116, 65));
+    color: floralwhite;
+    margin: 0px; 
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+.aleatoriedades-body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to bottom, rgb(61, 9, 68), rgb(65, 3, 21));
+    color: floralwhite;
+    margin: 0px; 
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+/*--------------------------------------------------------------------*/
+
 
 nav {
     padding: 10px 0px 10px 0px;
@@ -28,7 +49,7 @@ nav {
     width: 100%;
     text-align: center;
     z-index: 2;
-    box-shadow: 0 0 8px rgba(0, 0, 0, 1);
+    box-shadow: 0 0 100px rgba(0, 0, 0, 1);
 }
 
 /*--------------------------------------------------------------------*/
@@ -80,7 +101,7 @@ nav {
 
 .bloco-img {
     padding: 40px;
-    height: 300px;
+    height: 360px;
     background-color: black;
     transform: translateY(-380px);
     margin: 50px auto; /* centraliza o bloco */
@@ -106,14 +127,13 @@ nav {
 
 .bloco-fundo {
     padding: 10px;
-    height: 250px;
+    height: 500px;
     background-color: black;
     transform: translateY(-550px);
     z-index: 0;
     width: 100%;
     box-shadow: 0 0 8px rgba(0, 0, 0, 1)
 }
-
 
 /*--------------------------------------------------------------------*/
 
@@ -124,10 +144,10 @@ nav {
     height: 300px;
     width: 250px;
     z-index: 6;
-    border-radius: 100px;
+    border-radius: 50px;
     position: relative;
-    background: linear-gradient(to bottom, rgb(0, 0, 0), rgb(52, 4, 125));
-    box-shadow: 0 0 8px rgba(0, 0, 0, 1);
+    background-color: black;
+    box-shadow: 0 0 5px rgb(190, 111, 21);
 }
 
 .img-eu {
@@ -135,7 +155,7 @@ nav {
     height: 100%;
     position: relative;
     border-radius: 100px;
-    box-shadow: 0 0 8px rgba(0, 0, 0, 1);
+    box-shadow: 0 0 5px rgb(190, 111, 21);
 }
 
 .quem-sou-contexto {
@@ -148,11 +168,13 @@ nav {
     box-shadow: 0 0 8px rgba(0, 0, 0, 1);
     z-index: 5;
     position: relative;
-    background: linear-gradient(to bottom, rgb(0, 0, 0), rgb(52, 4, 125));
+    background: linear-gradient(to bottom, rgb(77, 6, 15), rgb(190, 111, 21));
 }
 
 
 .quem-sou-info-1 {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
     margin-top: -20px;
     margin-left: 550px;
     padding: 50px;
@@ -162,7 +184,7 @@ nav {
     box-shadow: 0 0 8px rgba(0, 0, 0, 1);
     z-index: 4;
     position: relative;
-    background: linear-gradient(to bottom, rgb(0, 0, 0), rgb(52, 4, 125));
+    background: linear-gradient(to bottom, rgb(77, 6, 15), rgb(190, 111, 21));
 
 }
 
@@ -177,7 +199,7 @@ nav {
     box-shadow: 0 0 8px rgba(0, 0, 0, 1);
     z-index: 0;
     position: relative;
-    background: linear-gradient(to bottom, rgb(0, 0, 0), rgb(52, 4, 125));
+    background: linear-gradient(to bottom, rgb(77, 6, 15), rgb(190, 111, 21));
 }
 
 .hobbies {
@@ -191,39 +213,58 @@ nav {
     box-shadow: 0 0 8px rgba(0, 0, 0, 1);
     z-index: 0;
     position: relative;
-    background: linear-gradient(to bottom, rgb(0, 0, 0), rgb(52, 4, 125));
+    background: linear-gradient(to bottom, rgb(77, 6, 15), rgb(190, 111, 21));
 
 }
 
 .hobbie1 {
+    font-family: fantasy;
     transform: translateY(-270px);
     margin-left: 50px;
     padding: 50px;
     background-color: black;
     border-radius: 30px;
-    width: 600px;
-    height: 300px;
+    width: 800px;
+    height: 600px;
     box-shadow: 0 0 8px rgba(0, 0, 0, 1);
     z-index: 0;
     position: relative;
-    background: linear-gradient(to bottom, rgb(0, 0, 0), rgb(52, 4, 125));
+    background: linear-gradient(to bottom, rgb(77, 6, 15), rgb(190, 111, 21));
 
 }
 
 .roblox-img-1 {
     padding: 30px;
-    background: linear-gradient(to bottom, rgb(0, 0, 0), rgb(52, 4, 125));
+    height: 40%;
+    width: 60%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    border-radius: 30px;
+    box-shadow: 0 0 5px rgb(190, 111, 21);
 
 }
 
 .roblox-img-2 {
+    margin-left: 250px;
+    transform: translateY(-40%);
     padding: 30px;
-    background: linear-gradient(to bottom, rgb(0, 0, 0), rgb(52, 4, 125));
+    height: 40%;
+    width: 60%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    border-radius: 30px;
+    box-shadow: 0 0 5px rgb(190, 111, 21);
 
 }
 
 .hobbie2 {
-    transform: translateY(-800px);
+    font-family: monospace;
+    font-size: large;
+    transform: translateY(-1150px);
     margin-left: 770px;
     padding: 50px;
     background-color: black;
@@ -233,19 +274,246 @@ nav {
     box-shadow: 0 0 8px rgba(0, 0, 0, 1);
     z-index: 0;
     position: relative;
-    background: linear-gradient(to bottom, rgb(0, 0, 0), rgb(52, 4, 125));
+    background: linear-gradient(to bottom, rgb(77, 6, 15), rgb(190, 111, 21));
 }
 
 .hobbie3 {
-    transform: translateY(-500px);
-    margin-left: 750px;
+    font-family: 'Times New Roman', Times, serif;
+    transform: translateY(-1000px);
+    margin-left: 800px;
     padding: 50px;
-    background-color: black;
     border-radius: 30px;
     width: 600px;
     height: 170px;
     box-shadow: 0 0 8px rgba(0, 0, 0, 1);
     z-index: 0;
     position: relative;
-    background: linear-gradient(to bottom, rgb(0, 0, 0), rgb(52, 4, 125));
+    background: linear-gradient(to bottom, rgb(77, 6, 15), rgb(190, 111, 21));
+}
+
+.santuario {
+    transform: translateY(-1000px);
+    margin-left: 1000px;
+    padding: 50px;
+    border-radius: 30px;
+    width: 300px;
+    height: 400px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 1);
+    z-index: 0;
+    position: relative;
+    background: linear-gradient(to bottom, rgb(77, 6, 15), rgb(190, 111, 21));
+}
+
+.santuario-img {
+    height: 100%;
+    width: 100%;
+}
+
+.chainsaw {
+    transform: translateY(-1400px);
+    margin-left: 600px;
+    padding: 50px;
+    border-radius: 30px;
+    width: 300px;
+    height: 400px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 1);
+    z-index: 0;
+    position: relative;
+    background: linear-gradient(to bottom, rgb(77, 6, 15), rgb(190, 111, 21));
+}
+
+.chainsaw-img {
+    height: 100%;
+    width: 100%;
+}
+
+.fallin {
+    transform: translateY(-1800px);
+    margin-left: 200px;
+    padding: 50px;
+    border-radius: 30px;
+    width: 300px;
+    height: 400px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 1);
+    z-index: 0;
+    position: relative;
+    background: linear-gradient(to bottom, rgb(77, 6, 15), rgb(190, 111, 21));
+}
+
+.fallin-img {
+    height: 100%;
+    width: 100%;
+}
+
+/*--------------------------------------------------------------------*/
+
+.soft {
+    margin-top: 50px;
+    margin-left: 800px;
+    border-radius: 30px;
+    padding: 50px;
+    height: 500px;
+    width: 500px;
+    background: linear-gradient(to bottom, rgb(77, 6, 15), rgb(190, 111, 21));
+    box-shadow: 0 0 30px rgba(0, 0, 0, 1);
+
+}
+
+.soft-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+}
+
+.amigos-contexto {
+    margin-top: -500px;
+    margin-left: 100px;
+    border-radius: 30px;
+    padding: 50px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    height: 100px;
+    width: 500px;
+    background: linear-gradient(to bottom, rgb(77, 6, 15), rgb(190, 111, 21));
+    box-shadow: 0 0 50px rgba(0, 0, 0, 1);
+}
+
+.heitor {
+    margin-top: 50px;
+    margin-left: 100px;
+    font-size: larger;
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 30px;
+    height: 300px;
+    width: 500px;
+    padding: 50px;
+    background: linear-gradient(to bottom, rgb(77, 6, 15), rgb(190, 111, 21));
+    box-shadow: 0 0 50px rgba(0, 0, 0, 1);
+}
+
+.thomas {
+     margin-top: 50px;
+    margin-left: 100px;
+    font-size: larger;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-radius: 30px;
+    height: 300px;
+    width: 500px;
+    padding: 50px;
+    background: linear-gradient(to bottom, rgb(77, 6, 15), rgb(190, 111, 21));
+    box-shadow: 0 0 50px rgba(0, 0, 0, 1);
+}
+
+.cripin {
+    margin-top: 50px;
+    transform: translateY(-600px);
+    margin-left: 800px;
+    font-size: larger;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border-radius: 30px;
+    height: 300px;
+    width: 500px;
+    padding: 50px;
+    background: linear-gradient(to bottom, rgb(77, 6, 15), rgb(190, 111, 21));
+    box-shadow: 0 0 50px rgba(0, 0, 0, 1);
+}
+
+.ezy {
+    margin-top: 50px;
+    transform: translateY(-600px);
+    margin-left: 800px;
+    font-size: larger;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 30px;
+    height: 300px;
+    width: 500px;
+    padding: 50px;
+    background: linear-gradient(to bottom, rgb(77, 6, 15), rgb(190, 111, 21));
+    box-shadow: 0 0 50px rgba(0, 0, 0, 1);
+}
+
+.leo {
+    margin-top: 50px;
+    transform: translateY(-900px);
+    margin-left: 100px;
+    font-size: larger;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 30px;
+    height: 300px;
+    width: 500px;
+    padding: 50px;
+    background: linear-gradient(to bottom, rgb(77, 6, 15), rgb(190, 111, 21));
+    box-shadow: 0 0 50px rgba(0, 0, 0, 1);
+}
+
+.amigos-imgs {
+    border-radius: 100px;
+}
+
+/*--------------------------------------------------------------------*/
+
+.aleatoriedades-contexto {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 50px;
+    border-radius: 30px;
+    margin-left: 100px;
+    padding: 50px;
+    height: 300px;
+    width: 500px;
+    background: linear-gradient(to bottom, rgb(77, 6, 15), rgb(190, 111, 21));
+    box-shadow: 0 0 50px rgba(0, 0, 0, 1);
+}
+
+.gato {
+    margin-top: 50px;
+    border-radius: 30px;
+    margin-left: 100px;
+    padding: 50px;
+    height: 600px;
+    width: 500px;
+    background: linear-gradient(to bottom, rgb(77, 6, 15), rgb(190, 111, 21));
+    box-shadow: 0 0 50px rgba(0, 0, 0, 1);
+}
+
+.gato-img {
+    width: 100%;
+    height: 100%;
+}
+
+.gradiente {
+    transform: translateY(-1000px);
+    margin-top: 50px;
+    border-radius: 30px;
+    margin-left: 800px;
+    padding: 50px;
+    height: 500px;
+    width: 300px;
+    background: linear-gradient(to bottom, rgb(77, 6, 15), rgb(190, 111, 21));
+    box-shadow: 0 0 50px rgba(0, 0, 0, 1);
+}
+
+.gradiente-img {
+    width: 100%;
+    height: 100%;
+}
+
+.sbr {
+    transform: translateY(-1000px);
+    margin-top: 50px;
+    border-radius: 30px;
+    margin-left: 800px;
+    padding: 50px;
+    height: 300px;
+    width: 600px;
+    background: linear-gradient(to bottom, rgb(77, 6, 15), rgb(190, 111, 21));
+    box-shadow: 0 0 50px rgba(0, 0, 0, 1);
+}
+
+.sbr-img {
+    width: 100%;
+    height: 100%;
+}
+
+.spamton-gif {
+    transform: translateY(-1750px);
+    margin-left: 1200px;
 }
